@@ -1,0 +1,7 @@
+venv
+.venv
+.env
+result
+.csv
+__pycache__
+pycache
